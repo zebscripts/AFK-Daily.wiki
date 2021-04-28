@@ -5,10 +5,10 @@ Here are the first steps to your first contributions. You can either use the com
 - [GitHub - First Contributions](https://github.com/firstcontributions/first-contributions)
 - [GitHub Desktop - First Contributions](https://github.com/firstcontributions/first-contributions/blob/master/gui-tool-tutorials/github-desktop-tutorial.md)
 
-## Editor
+### Editor
 We use [![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat-square&logo=visual%20studio%20code&logoColor=white)](https://code.visualstudio.com/) to develop this project. 
 
-### Extensions
+#### Extensions
 We use those extensions:
 - [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
 - [ShellCheck](https://marketplace.visualstudio.com/items?itemName=timonwong.shellcheck)
@@ -19,7 +19,7 @@ Some other useful extensions:
 - [Trailing Spaces](https://marketplace.visualstudio.com/items?itemName=shardulm94.trailing-spaces)
 
 
-### Settings
+#### Settings
 We use those settings (store in `.vscode/settings.json`):
 
 ```js
