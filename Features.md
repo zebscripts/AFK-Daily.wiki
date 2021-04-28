@@ -19,8 +19,7 @@ As of now, the script is capable of completing the following inside the game:
 * Collect Mail
 * Collect Daily/Weekly/Monthly rewards from Merchants
 
-<details>
-<summary>There are more features planned though, check them out here!</summary>
+## There are more features planned though, check them out here!
 
 - [x] Add some sort of config, ideally a `./deploy.sh config`
 - [x] Check if there are Bounty Quests to collect before sending out heroes on quests
@@ -43,8 +42,6 @@ As of now, the script is capable of completing the following inside the game:
   - [ ] Guild Hunts without quick battle
 - [x] Collect daily rewards from Oak Inn
 - [x] [Summon one hero with companion points to get the 20 Activity points from the daily bounty](https://github.com/zebscripts/AFK-Daily/discussions/34)
-
-</details>
 
 ## Feature Requests
 
