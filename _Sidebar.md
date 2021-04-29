@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Features]]
-- [Quick Start](wiki#quick-start)
+- [Quick Start](https://github.com/zebscripts/AFK-Daily/wiki#quick-start)
   - [[Requirements]]
   - [[Usage]]
   - [[Config]]
