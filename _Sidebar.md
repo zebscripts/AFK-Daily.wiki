@@ -1,8 +1,8 @@
-- [Home](https://github.com/zebscripts/AFK-Daily/wiki)
-- [Features](https://github.com/zebscripts/AFK-Daily/wiki/Features)
-- [Quick Start](https://github.com/zebscripts/AFK-Daily/wiki#quick-start)
-  - [Requirements](https://github.com/zebscripts/AFK-Daily/wiki/Requirements)
-  - [Usage](https://github.com/zebscripts/AFK-Daily/wiki/Usage)
-  - [Config](https://github.com/zebscripts/AFK-Daily/wiki/Config)
-- [FAQ](https://github.com/zebscripts/AFK-Daily/wiki/FAQ)
-- [Contribute](https://github.com/zebscripts/AFK-Daily/wiki/Contribute)
+- [[Home]]
+- [[Features]]
+- [Quick Start](wiki#quick-start)
+  - [[Requirements]]
+  - [[Usage]]
+  - [[Config]]
+- [[FAQ]]
+- [[Contribute]]
