@@ -59,9 +59,7 @@ We use those settings (store in `.vscode/settings.json`):
         "1090",                                 // https://github.com/koalaman/shellcheck/wiki/SC1090
         "1091",                                 // https://github.com/koalaman/shellcheck/wiki/SC1091
         "2034",                                 // https://github.com/koalaman/shellcheck/wiki/SC2034
-        "2119",                                 // https://github.com/koalaman/shellcheck/wiki/SC2119
         "2154",                                 // https://github.com/koalaman/shellcheck/wiki/SC2154
-        "3053",                                 // https://github.com/koalaman/shellcheck/wiki/SC3053
         "3057",                                 // https://github.com/koalaman/shellcheck/wiki/SC3057
         "3060"                                  // https://github.com/koalaman/shellcheck/wiki/SC3060
     ]
