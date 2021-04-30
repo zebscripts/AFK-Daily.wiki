@@ -181,7 +181,7 @@ Here is the [source](https://www.javacodegeeks.com/2013/10/shell-scripting-best-
 
 8. Use uppercase variable names for environment variables only
 
-    > My personal preference is that all variables should be lowercase, except for environment variables. For example:
+    > My personal preference is that all variables should be lowercase, except for environment variables.
 
 9. Prefer shell builtins over external programs
 
