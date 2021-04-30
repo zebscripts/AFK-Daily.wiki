@@ -64,3 +64,7 @@ Running the script on Nox:
 ```sh
 ./deploy.sh nox
 ```
+
+<hr>
+
+[Previous](https://github.com/zebscripts/AFK-Daily/wiki/Requirements) | [Next](https://github.com/zebscripts/AFK-Daily/wiki/Config)
