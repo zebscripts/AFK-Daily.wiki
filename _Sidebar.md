@@ -1,8 +1,21 @@
+## AFK-Daily
+
 - [[Home]]
 - [[Features]]
-- [Quick Start](https://github.com/zebscripts/AFK-Daily/wiki#quick-start)
-  - [[Requirements]]
-  - [[Usage]]
-  - [[Config]]
+
+### Installer
+
+1. [[Requirements]]
+2. [[Usage]]
+3. [[Config]]
+
+### Help
+
 - [[FAQ]]
+- [[Feature Requests]]
+- [[Known Issues]]
+- [[Troubleshooting]]
+
+### Development
+
 - [[Contribute]]
