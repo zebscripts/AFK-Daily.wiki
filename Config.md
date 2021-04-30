@@ -68,3 +68,9 @@ The script acts depending on a set of variables. In order to change these, open 
 | `doCollectQuestChests`      | `Boolean` | If `true`, collects daily quest chests.                                        | `true`  |
 | `doCollectMail`             | `Boolean` | If `true`, collects mail rewards.                                              | `true`  |
 | `doCollectMerchantFreebies` | `Boolean` | If `true`, collects free daily/weekly/monthly rewards from the Merchants page. | `false` |
+
+
+
+<hr>
+
+[Previous](https://github.com/zebscripts/AFK-Daily/wiki/Usage) | [Next](https://github.com/zebscripts/AFK-Daily/wiki/FAQ)
