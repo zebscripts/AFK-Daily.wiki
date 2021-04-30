@@ -74,3 +74,5 @@ In order to run the script, you'll need to be able to run/execute `.sh` files. T
 5. **[BusyBox](https://play.google.com/store/apps/details?id=stericson.busybox):** This will install one specific command that the script uses for pixel analysis.
 
 <hr>
+
+[Previous](https://github.com/zebscripts/AFK-Daily/wiki/Features) | [Next](https://github.com/zebscripts/AFK-Daily/wiki/Usage)
