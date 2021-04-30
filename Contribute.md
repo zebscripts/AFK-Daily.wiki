@@ -1,5 +1,3 @@
-# Contribute
-
 If you want to help you are more than welcome.
 
 ## Join the project
