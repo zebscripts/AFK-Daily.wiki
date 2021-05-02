@@ -7,7 +7,7 @@ Here are the first steps to your first contributions. You can either use the com
 - [GitHub - First Contributions](https://github.com/firstcontributions/first-contributions)
 - [GitHub Desktop - First Contributions](https://github.com/firstcontributions/first-contributions/blob/master/gui-tool-tutorials/github-desktop-tutorial.md)
 
-### Editor
+## Editor
 
 We use [![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat-square&logo=visual%20studio%20code&logoColor=white)](https://code.visualstudio.com/) to develop this project.
 
@@ -71,6 +71,12 @@ We use those settings (store in `.vscode/settings.json`):
     ]
 }
 ```
+
+## Check before a pull request
+
+Before doing a pull request, please check that everything is still working, and that your development is clean and has comments.
+
+You can use tools like [![WinMerge](https://img.shields.io/badge/WinMerge-yellow?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAALiUExURTB9v////+/y9n+w2+by/N/t+9nr+9Ln+svj+cHc87jT7a3L5qLC3Zq51OHh4U19pm2i0oy33e32/c7l+cHe97PX9aXP85jI8YS552+n2VuXzUSDuZaxyJWqvC12tL3X7PX5/u72/Z64zUJ0nl6bzs3g8fr9/+nz/dvs+s/m+ViSx6a90oaes4243czf8r5fYt/v+z1zoUWKxpK7350IDapNUC55uev0/b3M2nqYsKggIerHxKVQUCFSiff39+Hv+7DG2VF/prK/zFyCo5aWlq8sI/js7Nqdm14iKtPS0/b396q/08bKzU9ic3B7hX9/f/Xl4/HW0c15cKNIQcni+H+So2BygnCElba2trEnE7c3JO3NyPPe2+e5rtWKf40uCqtnANiUAOCcAOCZANqXAM+OAL2DAMKHAO3t7bs+I+i8s+SsnMttXa1WOdLLsvTv0fz32MJJJvDRyOe0pOezo+Cdh+Cbh9aCatDGn/Ppu/vxweGmAMlTJ/HLu+mvleeni+eoi+KVdNNoSqM6C8tYAPd+AP+FAP+CAPTRP89dKOyuiOOKUuaVY+edbuqkeOKJWN10QuB/QddmJaNPGpyJOtnCUfDWWfDXWeGvANVnKvC2gOeKMuV/HuBmGOBwGos5C0kyBqVhAOeFAP+WAP+TAPDZbuG1ANtwKPTAde+iNO6dJO+dJO+bJOuHHaJWG1pQL42BTMi3bOjVfvHcguO7BeF2Jt9uGPW8LPa/NvKqH+2fI5NHD4VwGL2fIty5JuO/KOK+J3BwcOeBKvzme/vcP6tlKT1DSGJsdI2bpqm2wrbAyrzEysLHy+2LLv76iodMHF9dXH6lyJrF66jQ9LHV9bnZ9tfp+uvz+/GRLLh7OhEmN5WVlfH4/vSPH8qNR2FgXxxJcLXU7oC774i/75DE8aHN8+qrXo6Niyhon7fY9r7c98bh+OPw+2iu63Gz7Xm37avS9Fel6V2n67rb98Pf9wAAAOGw/W4AAAD2dFJOU///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////AEo/IKkAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAJUSURBVDhPY/hKACAUMKACqCiyAkYEYGJghkkgK2BhZWPn4OTi5uHl4xcQhMogKxASFhEVE5eQlJKWkZWTh6pAVqCgCDNDiU9ZRRWiAlmBmrqGJsQMLW0dBl09sAqoAn2QAkY1oBkGYDO0+QyNjMEqoApMTL+agRSYs0LcIWBhyWBkZKTCAFNgZW1jawf0H9AMdXsNoBkOfAyOTk7ODC5QBa5u7h6eXiAF6qxgdzB78/n4+lkw+MMUBAQGBYNUwMwIcQgNCwuPACqIjAKB6Bjr2Lj4hMSkZBBISkpOSklNS0/NACrIDISArOzYnNy8/AJkkMQIVFBYFFsMBCXZpdll5bkVlVVIoBqkoKa2rr6+ob6+vrGhsb6puaW1rb29va2tDYg7wAo6u7q7e3r7+vr6eyZMnDR5ytRp06dPmzZtOhBOmwFSMHPW7DlgMHfO3HnzFyxctHjx4iUgvGTJ0mUgBctXrFy1etWaNavWrpm3bv2GjZs2I8AWkIJ5W+dt27Zt+47tO3ftXrBn7779B/YfOADGQBKk4KvLQSA4dPjIzqPHjp846XTq1OnTZ874+PicOXP6NFgBGJw913H+QvjFS5evXBUJEb7GymIudF2dRQih4Mbhm7duK3GGCLNf02C1Z1EXuqOgoHDnDkLB3Xv3H3g+fPT4ifhTsCHsbKwsLCxICp49d3lh9/LqK5HXEEPeAO24g2wCEJgxXnn77j2yIQaKKAoYGD9cEUUzBE3B5Y+f3sIM+XDl8xcOdTQFYpc/oBmCpgALQFGAFSAp+OqPBfj7AwB9xPbYOIb0FQAAAABJRU5ErkJggg==)](https://winmerge.org/) to check every modification.
 
 ## Clean code
 
