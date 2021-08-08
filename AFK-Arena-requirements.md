@@ -2,8 +2,8 @@ You actually need to be quite advanced in the game to be able to run this script
 
 - **Mercenaries:** Stage 6-40
 - **Quick-battle Guild:** VIP 6 or higher
-- **Skip battle in arena:** VIP 6 or higher
-- **Unlock Bounty Autofill and Dispatch:** VIP 6 or higher
+- **Skip battle in the arena:** VIP 6 or higher
+- **Bounty Autofill and Dispatch:** VIP 6 or higher
 - **Auto-fill Heroes in quests:** VIP 6 or higher (or stage 12-40)
 - **Twisted Realm:** Stage 14-40
 - **Factional Towers:** Stage 15-1
