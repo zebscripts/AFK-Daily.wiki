@@ -43,4 +43,6 @@ Running the script on Nox:
 
 <hr>
 
-[Previous](https://github.com/zebscripts/AFK-Daily/wiki/Requirements) | [Next](https://github.com/zebscripts/AFK-Daily/wiki/Config)
+<div align="center">
+<a href="https://github.com/zebscripts/AFK-Daily/wiki/Config">Previous page</a>
+</div>
