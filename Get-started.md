@@ -1,7 +1,7 @@
 Here's how you can get started:
 
 1. Check if you are even able to run the script by taking a look at the [AFK Arena requirements](https://github.com/zebscripts/AFK-Daily/wiki/AFK-Arena-requirements).
-2. Install the necessary tools to run the script.
+2. Install the [necessary tools](https://github.com/zebscripts/AFK-Daily/wiki/Tools) to run the script.
 3. Change the script config to your needs.
 4. Run the script and watch it do stuff for you! It's fun, I promise.
 
