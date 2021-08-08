@@ -3,7 +3,7 @@
 - [[Features]]
 
 ### [[Get started]]
-1. [[Requirements]]
+1. [[AFK]]
 2. [[Usage]]
 3. [[Config]]
 
