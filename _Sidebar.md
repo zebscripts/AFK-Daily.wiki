@@ -7,7 +7,7 @@
 2. [[Usage]]
 3. [[Config]]
 
-###Help
+### Help
 - [[FAQ]]
 - [[Feature Requests]]
 - [[Known Issues]]
