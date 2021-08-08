@@ -1,35 +1,17 @@
-Welcome to the AFK-Daily wiki!
+Welcome to the AFK-Daily script wiki! You'll find everything you need to know in order to get up and running with the script here.
 
-This is still a work in progress for now, so please be patient.
+This is still a work in progress, so please be patient.
 
 ## About the project
 
-Here you can access the list of [features](https://github.com/zebscripts/AFK-Daily/wiki/Features).
+It's basically an auto-completer of the AFK Arena daily tasks. If you easily lose interest in playing a game because you have nothing to do, then we **strongly recommend not using this script**, it'll definitely ruin the fun for you. Otherwise, if you enjoy watching a computer perform tasks for you, you've come to the right place!
 
-## Quick start
+The script is capable of various things, [here's a list of all the features](https://github.com/zebscripts/AFK-Daily/wiki/Features). You can technically also use it solely as a "push campaign" or "push towers" script, more info here.
 
-- Before anything, please take a look at the [requirements](https://github.com/zebscripts/AFK-Daily/wiki/Requirements) and be certain to have a proper [installation](https://github.com/zebscripts/AFK-Daily/wiki/Requirements#installation) and good settings.
-- It's time to [start](https://github.com/zebscripts/AFK-Daily/wiki/Usage)
-  - Download the project
-  - Launch Bluestacks / Nox
-  - Execute `./deploy.sh` to generate the [`config.sh`](https://github.com/zebscripts/AFK-Daily/wiki/Config) file.
-  - Execute `./deploy.sh [bs/nox]` to start.
+## Quickstart
 
-## Tips
-
-Here are some tips to keep in mind:
-
-- Don't try to run the script with more than one device connected
-- Whenever something happens that you don't want to happen, just hit `Control+C` on the terminal and the script will instantly stop! *Note: If you happen to `Ctrl+C` while the script is `sleeping`, the terminal never exits. Please close and reopen it.*
-- If for some reason the script returns errors like `: not found[0]: syntax error`, it's probably because `afk-daily.sh` is not saved wth `LF` line endings. Supposedly the script already does the conversion for you, but it appears you'll have to [do it yourself](https://support.nesi.org.nz/hc/en-gb/articles/218032857-Converting-from-Windows-style-to-UNIX-style-line-endings). Apologies.
+We've created a wiki article explaining how to get started, check it out here.
 
 ## Want to contribute?
 
-You have and idea that could help the project, please read this [note](https://github.com/zebscripts/AFK-Daily/wiki/Features#feature-requests).
-
-If you want to join the development you can do it by following this [guide](https://github.com/zebscripts/AFK-Daily/wiki/Contribute)
-
-
-<hr>
-
-[Next](https://github.com/zebscripts/AFK-Daily/wiki/Features)
+Great! It's always nice to have more people take part and make the experience a better one for everyone. If you have a feature request and/or feedback or want to contribute by coding new features, check this article out for some more info!
