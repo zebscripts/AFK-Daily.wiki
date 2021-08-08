@@ -1,6 +1,7 @@
 ## General
 1. [[Home]]
-2. [[Features]] 
+2. [[Features]]
+3. [[Supported Devices]]
 
 ## [[Get started]]
 1. [[AFK Arena requirements]]
