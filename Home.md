@@ -12,7 +12,7 @@ The script is capable of various things, [here's a list of all the features](htt
 
 ## Quickstart
 
-We've created a wiki article explaining how to get started, check it out [here](https://github.com/zebscripts/AFK-Daily/wiki/Quickstart).
+We've created a wiki article explaining how to get started, check it out [here](https://github.com/zebscripts/AFK-Daily/wiki/Get-started).
 
 ## Want to contribute?
 
