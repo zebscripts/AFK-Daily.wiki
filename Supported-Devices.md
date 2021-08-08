@@ -1,5 +1,3 @@
-## Supported Platforms
-
 Theoretically, anything that supports `adb` and is capable of running the latest AFK Arena game version with a resolution of `1080x1920` should be supported. We do, however, recommend using Bluestacks as it's our emulator of choice to test the script on. It's impossible for us to test the script on every other platform, which means at least Bluestacks will most likely always work.
 
 - Bluestacks 5
