@@ -7,3 +7,11 @@ You actually need to be quite advanced in the game to be able to run this script
 - **Auto-fill Heroes in quests:** VIP 6 or higher (or stage 12-40)
 - **Twisted Realm:** Stage 14-40
 - **Factional Towers:** Stage 15-1
+
+<hr>
+
+<div align="center">
+<a href="https://github.com/zebscripts/AFK-Daily/wiki/AFK-Arena-requirements">Previous page</a>
+|
+<a href="https://github.com/zebscripts/AFK-Daily/wiki/Tools">Next page</a>
+</div>
