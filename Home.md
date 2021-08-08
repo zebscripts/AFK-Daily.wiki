@@ -1,4 +1,6 @@
-Welcome to the AFK-Daily script wiki! You'll find everything you need to know in order to get up and running with the script here.
+Welcome to the AFK-Daily script wiki!
+
+You'll find everything you need to know in order to get up and running with the script here.
 
 This is still a work in progress, so please be patient.
 
