@@ -1,17 +1,17 @@
-## AFK-Daily
-- [[Home]]
-- [[Features]]
+## General
+1. [[Home]]
+2. [[Features]] 
 
-### [[Get started]]
+## [[Get started]]
 1. [[AFK Arena requirements]]
 2. [[Usage]]
 3. [[Config]]
 
-### Help
+###Help
 - [[FAQ]]
 - [[Feature Requests]]
 - [[Known Issues]]
 - [[Troubleshooting]]
 
-### Development
+## Development
 - [[Contribute]]
