@@ -2,7 +2,7 @@
 - [[Home]]
 - [[Features]]
 
-### Installation
+### [[Get started]]
 1. [[Requirements]]
 2. [[Usage]]
 3. [[Config]]
