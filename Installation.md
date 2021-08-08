@@ -21,3 +21,11 @@
 9. Watch your device magically play for you. It's fun! I promise.
 
 **If for whatever reason `git clone https://github.com/zebscripts/AFK-Daily.git` (step 3) returns an error**, simply download this repository as a `.zip` file through the *big green "Code" button* at the top of this page, and unzip it into your directory. Then open the "AFK-Daily-master" repository, open a terminal there (step 2) and follow the rest of the steps starting at step 5. Keep in mind automatic updates won't be working then. [Send me a message](#troubleshooting), I'd be happy to help!
+
+<hr>
+
+<div align="center">
+<a href="https://github.com/zebscripts/AFK-Daily/wiki/Installation">Previous page</a>
+|
+<a href="https://github.com/zebscripts/AFK-Daily/wiki/Config">Next page</a>
+</div>
