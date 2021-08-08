@@ -1,9 +1,9 @@
 **For advanced users:**
 
-1. Clone this repo and `cd` into it .
+1. Clone this repo and `cd` into it.
 2. Connect your device to the computer (or start your emulator of choice).
 3. Run `./deploy.sh` to generate [`config.sh`](https://github.com/zebscripts/AFK-Daily/wiki/Config) and change its values if necessary.
-4. Run `./deploy.sh` again to run script.
+4. Check the [[usage]] page on how to run the script (or run `./deploy.sh` again).
 5. Watch your device magically play for you. It's fun! I promise.
 
 **For normal users:**
@@ -17,7 +17,7 @@
 5. Connect your device to the computer (or start your emulator of choice).
 6. Type `./deploy.sh` into your terminal.
 7. Configure [`config.sh`](https://github.com/zebscripts/AFK-Daily/wiki/Config) if necessary.
-8. Type `./deploy.sh` into your terminal once again to run the script with the `config.sh` variables.
+8. Check the [[usage]] page on how to run the script.
 9. Watch your device magically play for you. It's fun! I promise.
 
 **If for whatever reason `git clone https://github.com/zebscripts/AFK-Daily.git` (step 3) returns an error**, simply download this repository as a `.zip` file through the *big green "Code" button* at the top of this page, and unzip it into your directory. Then open the "AFK-Daily-master" repository, open a terminal there (step 2) and follow the rest of the steps starting at step 5. Keep in mind automatic updates won't be working then. [Send me a message](#troubleshooting), I'd be happy to help!
