@@ -7,7 +7,7 @@ Theoretically, anything that supports `adb` and is capable of running the latest
 
 <hr>
 
-*Bluestacks 5:*
+*[Bluestacks 5](https://www.bluestacks.com/):*
 
    1. **Display:**
       - Change the resolution to `1080x1920`
@@ -20,11 +20,11 @@ Theoretically, anything that supports `adb` and is capable of running the latest
 
 <hr>
 
-*Memu:*
+*[Memu](https://www.memuplay.com/):*
 
 <hr>
 
-*Nox:*
+*[Nox](https://www.bignox.com/):*
 
 1. **Settings:** Under Nox settings, make sure to make the following changes:
    1. **General:**
