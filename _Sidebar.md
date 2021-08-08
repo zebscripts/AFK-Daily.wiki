@@ -12,9 +12,9 @@
 
 ## Help
 - [[FAQ]]
-- [[Feature Requests]]
 - [[Known Issues]]
 - [[Troubleshooting]]
 
 ## Development
+- [[Feature Requests]]
 - [[Contribute]]
