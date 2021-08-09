@@ -1,4 +1,4 @@
-You actually need to be quite advanced in the game to be able to run this script. For now, the script assumes you're already **at least at stage 15-1**. Plans to take newer players into consideration exist, they're not yet implemented though. Here are the necessary in-game features, along with their respective unlock levels:
+The script has gotten pretty modular lately, and users have a lot of control over which features they want to make use of. Technically speaking, the script could run on a level 1 account though you'd only be able to use like 10% of the features. Just make sure to select the features your account is capable of doing:
 
 - **Mercenaries:** Stage 6-40
 - **Quick-battle Guild:** VIP 6 or higher
