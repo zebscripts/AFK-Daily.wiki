@@ -11,6 +11,7 @@
 5. [[Usage]]
 
 ## Help
+- [[Tips]]
 - [[FAQ]]
 - [[Known Issues]]
 - [[Troubleshooting]]
