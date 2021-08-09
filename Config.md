@@ -1,17 +1,17 @@
-The script acts depending on a set of variables. In order to change these, open `config.sh` with a text editor of choice, and update them. If you do not have/see a `config.sh` file, simply run the script once (`./deploy.sh`), it should get automatically generated for you to edit. **Do not delete any variable inside `config.sh`.**
+The script acts depending on a set of variables. In order to change these, open `config.ini` with a text editor of choice, and update them. If you do not have/see a `config.ini` file, simply run the script once (`./deploy.sh`), it should get automatically generated for you to edit.
 
 ### Player
 
 | Variable              |   Type    | Description                                                                                                                                | Default |
 | :-------------------- | :-------: | :----------------------------------------------------------------------------------------------------------------------------------------- | :-----: |
-| `canOpenSoren`        | `Boolean` | Set to `true` if the player has permissions to open Soren.                                                                                 | `false` |
+| `canOpenSoren`        | `Boolean` | If `true`, the player has permission to open Soren.                                                                                 | `false` |
 | `arenaHeroesOpponent` | `Number`  | Choose which opponent to fight in the Arena of Heroes. Possible entries: `1`, `2`, `3`, `4`, `5`. `1` being at the top, `5` at the bottom. |   `5`   |
 
 ### General
 
 | Variable        |   Type    | Description                                                                                                                                  |    Default     |
 | :-------------- | :-------: | :------------------------------------------------------------------------------------------------------------------------------------------- | :------------: |
-| `waitForUpdate` | `Boolean` | If `true`, waits until the update has finished downloading. If `false`, ignores update and runs script.                                      |     `true`     |
+| `waitForUpdate` | `Boolean` | If `true`, waits until the in-game update has finished.                                     |     `true`     |
 | `endAt`         | `String`  | Script will end at the chosen location. Possible entries: `oak`, `soren`, `mail`, `chat`, `tavern`, `merchants`, `campaign`, `championship`. | `championship` |
 
 ### Repetitions
