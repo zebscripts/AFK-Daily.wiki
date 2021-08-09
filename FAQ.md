@@ -17,7 +17,3 @@ Do with this information what you want. I'm *not responsible at all* if anything
 ###  Will this ever be available on iOS?
 
 Nope. Install Bluestacks and run this script.
-
-<hr>
-
-[Previous](https://github.com/zebscripts/AFK-Daily/wiki/Config) | [Next](https://github.com/zebscripts/AFK-Daily/wiki/Feature-Requests)
