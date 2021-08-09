@@ -16,7 +16,7 @@ We've created a wiki article explaining how to get started, check it out [here](
 
 ## Want to contribute?
 
-Great! It's always nice to have more people take part and make the experience a better one for everyone. If you have a feature request and/or feedback or want to contribute by coding new features, check this article out for some more info!
+Great! It's always nice to have more people take part and make the experience a better one for everyone. If you have a feature request and/or feedback, take a look at [this article](https://github.com/zebscripts/AFK-Daily/wiki/Feature-Requests). If you want to contribute by coding new features, check [this article](https://github.com/zebscripts/AFK-Daily/wiki/Contribute) instead!
 
 ## Discord
 
