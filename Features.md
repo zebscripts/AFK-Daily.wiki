@@ -19,6 +19,9 @@ As of now, the script is capable of completing the following:
 * Collect Mail
 * Collect Daily/Weekly/Monthly rewards from Merchants
 
+## Push campaign/towers only
+It is also possible to use the script to push campaign levels or Kings Towers only. In order to do this, simply disable any other feature in the `config.ini` and set `maxCampaignFights` and/or `maxKingsTowerFights` accordingly.
+
 ## There are more features planned though, check them out here!
 
 - [x] Add some sort of config, ideally a `./deploy.sh config`
