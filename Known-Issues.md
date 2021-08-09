@@ -16,7 +16,3 @@
 <hr>
 
 If you encounter an issue that is *not* listed above or in [issues](https://github.com/zebscripts/AFK-Daily/issues), feel free to [open a new issue](https://github.com/zebscripts/afk-daily/issues/new)! I will try my best to add existing ones.
-
-<hr>
-
-[Previous](https://github.com/zebscripts/AFK-Daily/wiki/Feature-Requests) | [Next](https://github.com/zebscripts/AFK-Daily/wiki/Troubleshooting)
