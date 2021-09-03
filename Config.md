@@ -1,25 +1,25 @@
-The script acts depending on a set of variables. In order to change these, open `config.ini` with a text editor of choice, and update them. If you do not have/see a `config.ini` file, simply run the script once (`./deploy.sh`), it should get automatically generated for you to edit.
+The script acts depending on a set of variables. In order to change these, open `config.ini` with a text editor of choice, and update them. If you do not have/see a `config.ini` file, simply run the script once (`./deploy.sh -c`), it should get automatically generated for you to edit.
 
 ### Player
 
 | Variable              |   Type    | Description                                                                                                                                | Default |
 | :-------------------- | :-------: | :----------------------------------------------------------------------------------------------------------------------------------------- | :-----: |
-| `canOpenSoren`        | `Boolean` | If `true`, the player has permission to open Soren.                                                                                 | `false` |
+| `canOpenSoren`        | `Boolean` | If `true`, the player has permission to open Soren.                                                                                        | `false` |
 | `arenaHeroesOpponent` | `Number`  | Choose which opponent to fight in the Arena of Heroes. Possible entries: `1`, `2`, `3`, `4`, `5`. `1` being at the top, `5` at the bottom. |   `5`   |
 
 ### General
 
 | Variable        |   Type    | Description                                                                                                                                  |    Default     |
 | :-------------- | :-------: | :------------------------------------------------------------------------------------------------------------------------------------------- | :------------: |
-| `waitForUpdate` | `Boolean` | If `true`, waits until the in-game update has finished.                                     |     `true`     |
+| `waitForUpdate` | `Boolean` | If `true`, waits until the in-game update has finished.                                                                                      |     `true`     |
 | `endAt`         | `String`  | Script will end at the chosen location. Possible entries: `oak`, `soren`, `mail`, `chat`, `tavern`, `merchants`, `campaign`, `championship`. | `championship` |
 
 ### Repetitions
 
 | Variable                    |   Type   | Description                                                                                                              | Default |
 | :-------------------------- | :------: | :----------------------------------------------------------------------------------------------------------------------- | :-----: |
-| `maxCampaignFights`         | `Number` | The total amount of attempts to fight in the campaign. Only losses count as attempts.                                    |  `5`   |
-| `maxKingsTowerFights`       | `Number` | The total amount of attempts to fight in each King's Towers. Only losses count as attempts.                              |  `5`   |
+| `maxCampaignFights`         | `Number` | The total amount of attempts to fight in the campaign. Only losses count as attempts.                                    |   `5`   |
+| `maxKingsTowerFights`       | `Number` | The total amount of attempts to fight in each King's Towers. Only losses count as attempts.                              |   `5`   |
 | `totalAmountArenaTries`     | `Number` | The total amount of tries the player may fight in the Arena. The minimum is always 2, that's why its displayed as `2+X`. |  `2+0`  |
 | `totalAmountGuildBossTries` | `Number` | The total amount of tries the player may fight a Guild Boss. The minimum is always 2, that's why its displayed as `2+X`. |  `2+0`  |
 
@@ -59,7 +59,8 @@ The script acts depending on a set of variables. In order to change these, open 
 | `doBuyFromStore`          | `Boolean` | If `true`, buys items from store.                                                                                    | `true`  |
 | `doStrengthenCrystal`     | `Boolean` | If `true`, strengthens the resonating Crystal (without leveling up).                                                 | `true`  |
 | `doCompanionPointsSummon` | `Boolean` | If `true`, summons one hero with Companion Points.                                                                   | `false` |
-| `doCollectOakPresents`    | `Boolean` | **Only works if "Hide Inn Heroes" is enabled under "Settings -> Memory".** If `true`, collects Oak Inn red presents. | `false` |
+<!-- | `doCollectOakPresents`    | `Boolean` | **Only works if "Hide Inn Heroes" is enabled under "Settings -> Memory".** If `true`, collects Oak Inn red presents. | `false` | -->
+| `doCollectOakPresents`    | `Boolean` | If `true`, collects Oak Inn red presents.                                                                            | `false` |
 
 ### End
 
