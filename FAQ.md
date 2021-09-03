@@ -1,27 +1,24 @@
-### Can I get banned by using this script?
+If you encounter an issue that is *not* listed below or in [issues](https://github.com/zebscripts/AFK-Daily/issues), feel free to [open a new issue](https://github.com/zebscripts/afk-daily/issues/new)! You can also [join our Discord](https://discord.com/invite/Fq2cfqjp8D) and let us know there that you're having trouble.
 
-I've tried getting in contact with Lilith through various means, and until this day I did **not** get an answer from them. Their [Terms of Service](https://www.lilithgames.com/termofservice.html) states the following:
+- [`#4`](https://github.com/zebscripts/afk-daily/issues/4) - Since the timings are quite hardcoded for now, there's always a chance that the script might skip something because it tried to take an action before the game even loaded it. An example of this is at the beginning when loading the game and switching between the first Tabs, or while fighting in the Legends Tournament. Worst case scenario the script either exits, or you'll have to go fight one extra time at the tournament.
+- [`#32`](https://github.com/zebscripts/AFK-Daily/issues/32) - Script breaks whenever resources are full. Please make sure to always collect them/spend them.
+- [`#33`](https://github.com/zebscripts/AFK-Daily/issues/33) - Script waits forever in the Arena of Heroes
+- The script does not auto-update to the latest version
 
-> You agree not to do any of the following while using our Services, Lilith Content, or User Content: [...] Use cheats, exploits, hacks, bots, mods or third party software designed to gain an advantage, perceived or actual, over other Members, or modify or interfere with the Service; [...]
+    You can easily update the script yourself by typing `git pull` in the terminal. If it still doesn't work, then I recommend deleting every file besides `config.ini` and running `git pull https://github.com/zebscripts/AFK-Daily`.
 
-In my opinion, this does **not** include this script, as players don't gain any type of advantage over other players. Maybe time in their life, but that's about it... I can also let you know there's a really low chance for Lilith to find out you're using this script, unless they actively try to search for it. And I doubt they're willing to spend resources into that.
+- `hexdump: not found`
 
-Though Lilith has confirmed, that using Bluestacks macros is allowed in the game. This makes me believe this script is also allowed.
+    This is most likely because your device does not have [busybox](https://play.google.com/store/apps/details?id=stericson.busybox) installed. Either install it on your device or try an emulator like Bluestacks out.
 
-<div align="center">
-<a href="https://imgur.com/Ho0O4ev"><img src="https://i.imgur.com/Ho0O4ev.png" alt="Example script output"></a>
-</div>
+- `protocol fault: stat response has wrong message id`
 
-Do with this information what you want. I'm *not responsible at all* if anything happens to your account. **Use at your own risk.**
-
-### Will this ever be available on iOS?
-
-Nope. Install Bluestacks and run this script.
+   This most likely happens because you did not enable Android Debug Bridge under the Bluestacks settings. Check the [requirements for Bluestacks](#requirements--installation) out.
 
 <!-- <hr>
 
 <div align="center">
-<a href="https://github.com/zebscripts/AFK-Daily/wiki/Tips">Previous page</a>
+<a href="https://github.com/zebscripts/AFK-Daily/wiki/FAQ">Previous page</a>
 |
-<a href="https://github.com/zebscripts/AFK-Daily/wiki/Known-Issues">Next page</a>
+<a href="https://github.com/zebscripts/AFK-Daily/wiki/Troubleshooting">Next page</a>
 </div> -->
