@@ -1,4 +1,4 @@
-As of now, the script is capable of completing the following:
+The script is capable of the following:
 
 * **Campaign**
   * Loot AFK chest
