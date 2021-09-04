@@ -1,17 +1,17 @@
 As of now, the script is capable of completing the following:
 
-* Campaign
+* **Campaign**
   * Loot AFK chest
   * Fight the current campaign level (automatically fight every three days for Mythic Trick)
   * Collect Fast Rewards
   * Send and receive Companion Points
   * Auto-lend Mercenaries
-* Dark Forest
+* **Dark Forest**
   * Send Heroes on Solo and Team Bounty Quests
   * Fight in the Arena of Heroes
   * Fight in the Legends Tournament
   * Fight in all available King's Towers
-* Ranhorn
+* **Ranhorn**
   * Fight Wrizz and Soren if available. Can also open Soren for you.
   * Fight in the Twisted Realm
   * Buy various items from the Store
@@ -26,11 +26,11 @@ As of now, the script is capable of completing the following:
   * Strengthen the Resonating Crystal
   * Summon one Hero with Companion Points
   * Collect Oak Inn presents
-* Finish
+* **Finish**
   * Collect Daily/Weekly/Campaign quest chests
   * Collect Mail
   * Collect Daily/Weekly/Monthly rewards from Merchants
-* Miscellaneous
+* **Miscellaneous**
   * Pretty script output
   * Android emulator compatibility (Bluestacks, Nox, Memu)
 
