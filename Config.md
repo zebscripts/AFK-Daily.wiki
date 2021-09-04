@@ -1,5 +1,14 @@
 The script acts depending on a set of variables. In order to change these, open `config.ini` with a text editor of choice, and update them. If you do not have/see a `config.ini` file, simply run the script with the `-c` flag (`./deploy.sh -c`), and it should get automatically generated for you to edit.
 
+- [Player](#player)
+- [General](#general)
+- [Repetitions](#repetitions)
+- [Store](#store)
+- [Campaign](#campaign)
+- [Dark Forest](#dark-forest)
+- [Ranhorn](#ranhorn)
+- [End](#end)
+
 ### Player
 
 | Variable              |   Type    | Description                                                                                                                                               | Default |
