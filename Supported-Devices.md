@@ -3,7 +3,7 @@ Theoretically, anything that supports `adb` and is capable of running the latest
 Here's a list of devices where the script has been successfully run at least once:
 
 - [Bluestacks 5](#Bluestacks-5)
-- [Memu](#Memu)
+- [MEmu](#MEmu)
 - [Nox](#Nox)
 - [Personal Android device](#Personal-Android-device)
 
@@ -22,7 +22,7 @@ Here's a list of devices where the script has been successfully run at least onc
 
 <hr>
 
-## [Memu](https://www.memuplay.com/)
+## [MEmu](https://www.memuplay.com/)
 
    1. **Display:**
       - Change the resolution to `1080x1920`
