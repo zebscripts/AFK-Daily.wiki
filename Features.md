@@ -1,42 +1,38 @@
 As of now, the script is capable of completing the following:
 
 * Campaign
-  * [x] Loot AFK chest
-  * [x] Fight the current campaign level (automatically fights every three days for Mythic Trick)
-  * [x] Collect Fast Rewards
-  * [x] Send and receive Companion Points
-  * [x] Auto-lend Mercenaries
+  * Loot AFK chest
+  * Fight the current campaign level (automatically fight every three days for Mythic Trick)
+  * Collect Fast Rewards
+  * Send and receive Companion Points
+  * Auto-lend Mercenaries
 * Dark Forest
-  * [x] Send Heroes on Solo and Team Bounty Quests
-  * [x] Fight in the Arena of Heroes
-  * [x] Fight in the Legends Tournament
-  * [x] Fight in all available King's Towers
+  * Send Heroes on Solo and Team Bounty Quests
+  * Fight in the Arena of Heroes
+  * Fight in the Legends Tournament
+  * Fight in all available King's Towers
 * Ranhorn
-  * [x] Fight Wrizz and Soren if available. Can also open Soren for you.
-  * [x] Fight in the Twisted Realm (necessary to have at least fought once against each TR boss for the game to save your formation)
-  * [x] Buy various items from the Store
-    * [x] Dust
-    * [x] Peo Coins
-    * [x] Soulstone
-    * [x] Primordial Emblem
-    * [x] Amplifying Emblem
-    * [x] Limited Gold / Diam offer
-    * [x] Weekly Guild
-    * [x] Weekly Labyrinth
-  * [x] Strengthen the Resonating Crystal
-  * [x] Summon one Hero with Companion Points
-  * [x] Collect Oak Inn presents
+  * Fight Wrizz and Soren if available. Can also open Soren for you.
+  * Fight in the Twisted Realm
+  * Buy various items from the Store
+    * Dust
+    * Poe Coins
+    * Soulstone
+    * Primordial Emblem
+    * Amplifying Emblem
+    * Limited Gold / Diam offer
+    * Weekly Guild
+    * Weekly Labyrinth
+  * Strengthen the Resonating Crystal
+  * Summon one Hero with Companion Points
+  * Collect Oak Inn presents
 * Finish
-  * [x] Collect daily, weekly, campaign quest chests
-  * [x] Collect Mail
-  * [x] Collect Daily/Weekly/Monthly rewards from Merchants
+  * Collect Daily/Weekly/Campaign quest chests
+  * Collect Mail
+  * Collect Daily/Weekly/Monthly rewards from Merchants
 * Miscellaneous
-  * [x] Possibility to specify a config file: `-c config`
-  * [x] Choose if you want to fight Wrizz/Soren or use Quick Battle
-  * [x] Make script output pretty
-  * [x] Android emulator compatibility (Bluestacks, Nox, Memu)
-  * [x] [Disable notifications while script is running](https://android.stackexchange.com/questions/194058/how-to-disable-peek-heads-up-notifications-globally-in-android-oreo): `adb shell settings put global heads_up_notifications_enabled 0` using `-n`
-  * [x] Test for screen size with `adb shell wm size`
+  * Pretty script output
+  * Android emulator compatibility (Bluestacks, Nox, Memu)
 
 ## Push campaign/towers only
 
@@ -50,6 +46,100 @@ It is also possible to use the script to push campaign levels or Kings Towers on
   * [x] Arenas without skipping
   * [x] Kings Tower without factional towers
   * [x] Guild Hunts without quick battle
+
+## CLI options
+
+```
+    _     ___   _  __        ___           _   _
+   /_\   | __| | |/ /  ___  |   \   __ _  (_) | |  _  _  
+  / _ \  | _|  | ' <  |___| | |) | / _` | | | | | | || | 
+ /_/ \_\ |_|   |_|\_\       |___/  \__,_| |_| |_|  \_, | 
+                                                   |__/  
+
+USAGE: deploy.sh [OPTIONS]
+
+DESCRIPTION
+   Automate daily activities within the AFK Arena game.  
+   More info: https://github.com/zebscripts/AFK-Daily    
+
+OPTIONS
+   -h, --help
+      Show help
+
+   -a, --account [ACCOUNT]
+      Specify account: "acc-[ACCOUNT].ini"
+      Remark: Please don't use spaces!
+
+   -d, --device [DEVICE]
+      Specify target device.
+      Values for [DEVICE]: bs (default), dev, nox, memu
+
+   -e, --event [EVENT]
+      Specify active event.
+      Values for [EVENT]: hoe
+
+   -f, --fight
+      Force campaign battle (ignore 3-day optimisation).
+
+   -i, --ini [CONFIG]
+      Specify config: "config-[CONFIG].ini"
+      Remark: Please don't use spaces!
+
+   -n
+      Disable heads-up notifications while script is running.
+
+   -r
+      Ignore resolution warning. Use this at your own risk.
+
+   -t, --test
+      Launch on test server (experimental).
+
+   -w, --weekly
+      Force weekly.
+
+DEV OPTIONS
+
+   -c, --check
+      Check if script is ready to be run.
+
+   -o, --output [OUTPUT_FILE]
+      Write log in [OUTPUT_FILE]
+      Remark: Folder needs to be created
+
+   -s <X>,<Y>[,<COLOR_TO_COMPARE>[,<REPEAT>[,<SLEEP>]]]
+      Test color of a pixel.
+
+   -v, --verbose [DEBUG]
+      Show DEBUG informations
+         DEBUG  = 0    Show no debug
+         DEBUG >= 1    Show getColor calls > value
+         DEBUG >= 2    Show test calls
+         DEBUG >= 3    Show all core functions calls
+         DEBUG >= 4    Show all functions calls
+         DEBUG >= 9    Show all calls
+
+EXAMPLES
+   Run script
+      ./deploy.sh
+
+   Run script with specific emulator (for example Nox)
+      ./deploy.sh -d nox
+
+   Run script on test server
+      ./deploy.sh -t
+
+   Run script forcing fight & weekly
+      ./deploy.sh -fw
+
+   Run script for color testing
+      ./deploy.sh -s 800,600
+
+   Run script with output file and with disabled notifications
+      ./deploy.sh -n -o ".history/$(date +%Y%m%d).log"
+
+   Run script on test server with output file and with disabled notifications
+      ./deploy.sh -n -t -a "test" -i "test" -o ".history/$(date +%Y%m%d).test.log"
+```
 
 <!-- <hr>
 
