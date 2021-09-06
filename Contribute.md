@@ -1,5 +1,16 @@
 Thank you for thinking about contributing! Help is always welcome.
 
+- [Join the project](#Join-the-project)
+- [Editor](#Editor)
+  - [Extensions](#Extensions)
+  - [Settings](#Settings)
+- [Check before a pull request](#check-before-a-pull-request)
+- [Clean code](#clean-code)
+  - [Markdown - MarkdownLint](#markdown---markdownlint)
+  - [Shell - ShellCheck](#shell---shellcheck)
+  - [Best Practices](#best-practices)
+- [Useful config files](#useful-config-files)
+
 ## Join the project
 
 Here are the first steps to your first contributions. You can either use the command line or GitHub Desktop:
@@ -257,7 +268,7 @@ arenaHeroesOpponent=5
 
 # General
 waitForUpdate=false
-endAt=mail
+endAt=campaign
 guildBattleType=quick
 allowCrystalLevelUp=false
 
@@ -278,7 +289,7 @@ buyStoreSoulstone=false
 buyStoreLimitedGoldOffer=false
 buyStoreLimitedDiamOffer=false
 buyWeeklyGuild=false
-buyWeeklyLabyrinth=true
+buyWeeklyLabyrinth=false
 
 # --- Actions --- #
 # Campaign
@@ -324,7 +335,7 @@ arenaHeroesOpponent=5
 
 # General
 waitForUpdate=true
-endAt=mail
+endAt=campaign
 guildBattleType=quick
 allowCrystalLevelUp=false
 
@@ -391,7 +402,7 @@ arenaHeroesOpponent=5
 
 # General
 waitForUpdate=true
-endAt=mail
+endAt=campaign
 guildBattleType=quick
 allowCrystalLevelUp=false
 
@@ -417,9 +428,9 @@ buyWeeklyLabyrinth=false
 # --- Actions --- #
 # Campaign
 doLootAfkChest=false
-doChallengeBoss=true
-doFastRewards=true
-doCollectFriendsAndMercenaries=true
+doChallengeBoss=false
+doFastRewards=false
+doCollectFriendsAndMercenaries=false
 
 # Dark Forest
 doSoloBounties=true
@@ -429,17 +440,17 @@ doLegendsTournament=true
 doKingsTower=true
 
 # Ranhorn
-doGuildHunts=true
-doTwistedRealmBoss=true
-doBuyFromStore=true
-doStrengthenCrystal=true
+doGuildHunts=false
+doTwistedRealmBoss=false
+doBuyFromStore=false
+doStrengthenCrystal=false
 doTempleOfAscension=false
 doCompanionPointsSummon=false
 doCollectOakPresents=false
 
 # End
-doCollectQuestChests=true
-doCollectMail=true
+doCollectQuestChests=false
+doCollectMail=false
 doCollectMerchantFreebies=false
 
 ```
@@ -458,7 +469,7 @@ arenaHeroesOpponent=5
 
 # General
 waitForUpdate=true
-endAt=mail
+endAt=campaign
 guildBattleType=quick
 allowCrystalLevelUp=true
 
@@ -476,8 +487,8 @@ buyStorePoeCoins=true
 buyStorePrimordialEmblem=true
 buyStoreAmplifyingEmblem=true
 buyStoreSoulstone=true
-buyStoreLimitedGoldOffer=false
-buyStoreLimitedDiamOffer=false
+buyStoreLimitedGoldOffer=true
+buyStoreLimitedDiamOffer=true
 buyWeeklyGuild=true
 buyWeeklyLabyrinth=true
 
@@ -525,7 +536,7 @@ arenaHeroesOpponent=5
 
 # General
 waitForUpdate=true
-endAt=mail
+endAt=campaign
 guildBattleType=quick
 allowCrystalLevelUp=false
 
