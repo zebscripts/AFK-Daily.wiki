@@ -2,10 +2,10 @@ Theoretically, anything that supports `adb` and is capable of running the latest
 
 Here's a list of devices where the script has been successfully run at least once:
 
-- [Bluestacks 5](#Bluestacks-5)
-- [MEmu](#MEmu)
-- [Nox](#Nox)
-- [Personal Android device](#Personal-Android-device)
+- [Bluestacks 5](#bluestacks-5)
+- [MEmu](#memu)
+- [Nox](#nox)
+- [Personal Android device](#personal-android-device)
 
 <hr>
 
